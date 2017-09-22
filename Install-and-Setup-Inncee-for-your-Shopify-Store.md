@@ -13,7 +13,7 @@ Create your Inncee account at <https://beta.inncee.com/auth/register>. Be sure t
 
 ### 1.2 Enter your myshopify domain to begin installing the app
 
-In step 3 of the registration process, you'll be prompted to enter your store's myshopify domain. Once you've filled in your domain, click on the "Begin installation" button and you'll be directed back to your Shopify store.
+In step 3 of the registration process, you'll be prompted to enter your store's myshopify domain. Once you've filled in your domain, click on the "Begin installation" button and you'll be directed back to your Shopify store where you'll need to approve our app install request.
 
 ![](https://beta.inncee.com/images/screenshots/registration-step-3.png)
 
@@ -23,9 +23,16 @@ Login to your Shopify store and you'll be navigated to a page in your store that
 
 ### 1.4 Install your Inncee tracking script in your theme files
 
-Once you've finished approving the permissions, you'll be redirected back to your Inncee dashboard where you will have to carry out the final step of the installation. 
+Once you've finished approving the permissions, you'll be redirected back to your Inncee dashboard and there will be just 1 final step to complete the installation. 
 
 Embedding your tracking script in your Shopify theme files.
+
+![](https://beta.inncee.com/images/screenshots/registration-script-install.png)
+
+```html
+<script type="text/javascript"
+src="https://api.inncee.com/scripts/shopify/tracker/YOUR_ACCOUNT_ID"></script>
+```
 
 
 
