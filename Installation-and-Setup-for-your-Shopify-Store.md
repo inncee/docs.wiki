@@ -1,5 +1,3 @@
-# Installation and Setup for your Shopify Store
-
 This guide will help walk you through installing the Inncee application for your Shopify Store.
 
 ## 1. Installing the Inncee app in Shopify
